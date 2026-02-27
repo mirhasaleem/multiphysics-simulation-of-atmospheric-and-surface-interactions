@@ -1,0 +1,16 @@
+{
+  "aluminum": {
+    "density": 2700,
+    "youngs_modulus": 70000000000,
+    "poisson_ratio": 0.33,
+    "thermal_conductivity": 237,
+    "specific_heat": 900
+  },
+  "titanium": {
+    "density": 4500,
+    "youngs_modulus": 116000000000,
+    "poisson_ratio": 0.34,
+    "thermal_conductivity": 21.9,
+    "specific_heat": 522
+  }
+}
